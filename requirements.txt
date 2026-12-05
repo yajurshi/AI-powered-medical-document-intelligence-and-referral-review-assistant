@@ -1,0 +1,10 @@
+# Runtime dependencies (Python 3.11)
+google-genai>=1.0.0,<2.0.0
+python-dotenv>=1.0.1,<2.0.0
+streamlit>=1.40.0,<2.0.0
+
+# PDF text extraction; OCR will be added when the ingestion slice is implemented.
+pypdf>=5.0.0,<7.0.0
+
+# Development and evaluation
+pytest>=8.0.0,<9.0.0
